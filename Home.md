@@ -1,3 +1,3 @@
 ### 美术字生成
 
-#1
+https://github.com/happypeter/yikuaibing/issues/1
